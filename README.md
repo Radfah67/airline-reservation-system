@@ -78,3 +78,7 @@ airline-reservation-system/
 All names, e-mails and phone numbers in the sample data are fictional.
 
 **Author:** Radfah Al-Saiari — [GitHub](https://github.com/Radfah67)
+
+## License
+
+© All rights reserved. This work is shared for viewing only — it may not be copied, modified or reused without written permission. See [LICENSE](LICENSE).
